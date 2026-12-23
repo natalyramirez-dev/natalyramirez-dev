@@ -1,4 +1,4 @@
-# Nataly Ramírez 👋
+# Nataly Ramírez 
 
 ### Software Developer | Frontend & Full Stack Development
 
