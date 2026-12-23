@@ -1,119 +1,137 @@
-# 👩🏻‍💻 Nataly Ramirez
+# Nataly Ramírez 👋
 
-### Software Developer
+### Software Developer | Frontend & Full Stack Development
 
-Estudiante de Ingeniería de Sistemas interesada en el desarrollo de aplicaciones web y en seguir aprendiendo nuevas tecnologías. Me gusta trabajar en proyectos donde pueda combinar lógica, diseño e implementación, especialmente en el desarrollo Frontend y Full Stack.
+I'm a Software Developer interested in building practical, user-focused applications and solving problems through technology.
 
----
+I have experience working on real-world projects for clients, collaborating on software development teams, and building academic projects involving web applications, backend services, databases, and software architecture.
 
-## 🛠️ Tecnologías
-
-**Lenguajes:**
-JavaScript · TypeScript · Java · Python
-
-**Frontend:**
-Angular · React · HTML · CSS
-
-**Backend:**
-Node.js · NestJS
-
-**Bases de datos:**
-SQL · MySQL
-
-**Herramientas:**
-Git · GitHub · Visual Studio Code
+I enjoy learning new technologies, improving my development skills, and turning ideas into functional solutions.
 
 ---
 
-## 🚀 Proyectos
+## Technologies & Tools
 
-### UniHub
+**Languages**
+- JavaScript · TypeScript · Python · Java · C#
 
-🔗 https://github.com/Macacofig/TallerSisInfoProyect
+**Frontend**
+- React · Next.js · Angular · HTML · CSS
 
-**Mi rol:** Desarrollo Frontend. Trabajé en la autenticación de usuarios y en la navegación de la aplicación. Implementé el manejo de sesión, la visualización dinámica del usuario y las opciones de perfil y cierre de sesión en la interfaz.
+**Backend**
+- Node.js · NestJS · Spring Boot · ASP.NET Core
+
+**Databases**
+- MySQL · PostgreSQL · SQL Server · MongoDB · Redis
+
+**Tools & Technologies**
+- Git · GitHub · Docker · Nginx · Keycloak
 
 ---
+
+## Real-World Projects
+
+Projects developed for real clients, where I participated in building software solutions based on practical needs.
+
+### 1. ElectroMania
+
+[Repository: WalterRochaSevilla/ElectroMania](https://github.com/WalterRochaSevilla/ElectroMania)
+
+Web development project for a real client. Participated in the development of a software solution tailored to the client's requirements.
+
+### 2. Annie-Atai-AI
+
+[Repository: EL-14-0/Annie-Atai-AI](https://github.com/EL-14-0/Annie-Atai-AI)
+
+AI-related project developed for a real client. Participated in the development of the project as part of a collaborative team.
+
+### 3. IO2
+
+[Repository: Macacofig/IO2](https://github.com/Macacofig/IO2)
+
+Collaborative software project developed for a real client. My contributions included:
+- Development of a loading page.
+- Improvements related to bibliographic material.
+- Development and improvements to the teacher module.
+
+---
+
+## Academic & Collaborative Projects
+
+### ShopWave Fusion
+
+[Repository: Final-Shopwave](https://github.com/natalyramirez-dev/Final-Shopwave)
+
+Full-stack e-commerce platform developed with Next.js, React, TypeScript, and a Spring Boot REST API.
+
+Project features include:
+- User authentication with JWT.
+- Role-based access control.
+- Product catalog and shopping cart.
+- Order management.
+- Administrative panel.
 
 ### Ferretería Joel
 
-🔗 https://github.com/Macacofig/FERRETERIA-Joel
+[Repository: FERRETERIA-Joel](https://github.com/Macacofig/FERRETERIA-Joel)
 
-**Mi rol:** Desarrollo Frontend. Trabajé en la creación del Home, la navegación y la organización del menú de opciones. También realicé mejoras visuales y ajustes en las opciones relacionadas con la gestión de productos, ventas y caja.
+Software solution for a hardware store, developed with ASP.NET Core and Razor Pages.
 
----
+My contributions focused on frontend development, including:
+- Home page development.
+- Navigation menu implementation and organization.
+- Interface improvements for product, sales, and cash management sections.
 
-### Proyecto de Ingeniería de Software
+### Ferretería Joel - Microservices
 
-🔗 https://github.com/Macacofig/Ing-Software-ProjectBolivia
+[Repository: Ferreteria_Joel_MicroServicios](https://github.com/Macacofig/Ferreteria_Joel_MicroServicios)
 
-**Mi rol:** Desarrollo Full Stack. Trabajé en la interfaz y lógica relacionada con usuarios, incluyendo registro, búsqueda y diferentes funcionalidades del sistema. También participé en refactorizaciones, pruebas y mejoras de la interfaz.
+A microservices-based version of the hardware store system, exploring distributed application architecture.
 
----
+Technologies and concepts include:
+- ASP.NET Core.
+- API Gateway with YARP.
+- Keycloak authentication.
+- Independent services and databases.
+- Communication between application components.
 
 ### Ingeniería de Software - Ventas
 
-🔗 https://github.com/Macacofig/Ing-Software-Ventas
+[Repository: Ing-Software-Ventas](https://github.com/Macacofig/Ing-Software-Ventas)
 
-**Mi rol:** Desarrollo de software. Participé en el desarrollo y mejora de funcionalidades del sistema de ventas, trabajando tanto en aspectos de implementación como en ajustes visuales para la presentación del proyecto.
+Collaborative sales management project. My contributions included implementing business calculation logic, including volumetric weight calculations and improvements to the user interface.
 
----
+### Project Bolivia
 
-### Tec Web II - Proyecto 1
+[Repository: Ing-Software-ProjectBolivia](https://github.com/Macacofig/Ing-Software-ProjectBolivia)
 
-🔗 https://github.com/Macacofig/Tec-Web-II-Proyecto1
+Collaborative software project focused on application functionality and testing. My contributions included work on user-related features, registration, search functionality, and interface improvements.
 
-**Mi rol:** Desarrollo Frontend. Trabajé en diferentes secciones de la página, incluyendo Navbar, Hero, Features y Footer. También implementé mejoras visuales, contenido de imágenes, atributos `alt` y diseño responsive.
+### Despensa
 
----
+[Repository: despensa](https://github.com/natalyramirez-dev/despensa)
 
-### Pixel Perfect
-
-🔗 https://github.com/Macacofig/Tec-Web-II-Pixel-Perfect
-
-**Mi rol:** Desarrollo Frontend. Trabajé en la construcción y adaptación visual de la página, realizando ajustes de tipografía, diseño responsive y diferentes mejoras para lograr una interfaz más consistente.
+Application project focused on implementing frontend and backend functionality, coordinating application features and working with local data persistence.
 
 ---
 
-### Project React
+## What I'm Interested In
 
-🔗 https://github.com/Macacofig/ProjectReact
-
-**Mi rol:** Desarrollo Frontend. Proyecto realizado utilizando React para trabajar en la construcción de interfaces y componentes reutilizables.
-
----
-
-### Proyect Nest
-
-🔗 https://github.com/Macacofig/ProyectNest
-
-**Mi rol:** Desarrollo Backend. Proyecto orientado al desarrollo de servicios utilizando NestJS, trabajando con la estructura y lógica necesaria para una aplicación backend.
+- Full Stack Web Development
+- Frontend Development and UI/UX
+- Backend Development and REST APIs
+- Database Design and Management
+- Software Architecture
+- Artificial Intelligence and its applications
+- Continuous learning and collaborative development
 
 ---
 
-### Proyecto Final de Análisis
+## Connect With Me
 
-🔗 https://github.com/Macacofig/ProjectoFinalAnalisis
-
-**Mi rol:** Desarrollo del proyecto. Participé en la implementación y organización de las funcionalidades desarrolladas como parte del proyecto final de análisis.
-
----
-
-### Java
-
-🔗 https://github.com/Macacofig/Java
-
-**Mi rol:** Desarrollo en Java. Repositorio utilizado para trabajar conceptos de programación y desarrollar diferentes ejercicios y prácticas utilizando Java.
+- **GitHub:** [natalyramirez-dev](https://github.com/natalyramirez-dev)
+- **LinkedIn:** [Nataly Ramírez](https://www.linkedin.com/in/nataly-ramirez-machicado)
+- **Email:** nramirezmachicado@gmail.com
 
 ---
 
-## 📚 Otros proyectos
-
-Además de los proyectos destacados, también he trabajado en diferentes proyectos académicos y personales relacionados con desarrollo web, programación y análisis de sistemas.
-
----
-## Connect with me
-
-* LinkedIn: https://www.linkedin.com/in/nataly-ramirez-machicado
-* Email: nramirezmachicado@gmail.com
-* Github: https://github.com/natalyramirez-dev
